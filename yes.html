@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our date — pick a day 🎉</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+<body class="yes-page">
+    <div class="hearts-bg"></div>
+
+    <div class="container yes-container">
+        <h1 class="yes-title">Knew you would say yes! 🎉</h1>
+
+        <div class="gif-container">
+            <img id="cat-gif" src="https://media.tenor.com/eNHbizSfVb0AAAAj/lovemode-cute.gif" alt="celebrating">
+        </div>
+
+        <p class="yes-sub">You just made me the happiest person! 💕</p>
+
+        <div class="date-pick-block">
+            <p class="date-label" id="date-block-title">Choose the date for our perfect date ☕✨</p>
+            <div class="date-row">
+                <input type="date" id="our-date" class="our-date-input" name="our-date" aria-describedby="date-block-title" aria-label="Choose date for our date">
+                <button type="button" class="date-open-btn" id="date-open-btn" aria-label="Open calendar to choose date">📅 Open calendar</button>
+            </div>
+        </div>
+
+        <div id="date-romance" class="date-romance" hidden>
+            <p class="romance-line" id="romance-line"></p>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="music/beabadoobee - Glue Song (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🔊</button>
+
+    <script src="mail-config.js"></script>
+    <script src="yes-script.js"></script>
+</body>
+</html>
